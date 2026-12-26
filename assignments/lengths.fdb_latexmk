@@ -1,8 +1,9 @@
 # Fdb version 4
-["pdflatex"] 1798285795.94693 "c:/Users/pgaju/OneDrive/Documents/Coding/JMOC-2026-Assignments/assignments/lengths.tex" "lengths.pdf" "lengths" 1798285798.3769 2
+["pdflatex"] 1798285922.61941 "c:/Users/pgaju/OneDrive/Documents/Coding/JMOC-2026-Assignments/assignments/lengths.tex" "lengths.pdf" "lengths" 1798285925.82091 2
   "C:/Users/pgaju/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1792396036 80937 69c9fe62dbfcb9bfda3cad7108b482e4 ""
   "C:/Users/pgaju/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs10.tfm" 1765890771 688 37338d6ab346c2f1466b29e195316aa4 ""
   "C:/Users/pgaju/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs5.tfm" 1765890772 684 3a51bd4fd9600428d5264cf25f04bb9a ""
+  "C:/Users/pgaju/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs7.tfm" 1765890772 692 1b6510779f0f05e9cbf03e0f6c8361e6 ""
   "C:/Users/pgaju/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1796384222 13373065 6d36b5ca63ca40f331235f494a287b05 ""
   "C:/Users/pgaju/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1233951848 1004 54797486969f23fa377b128694d548df ""
   "C:/Users/pgaju/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1233951848 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
@@ -246,10 +247,10 @@
   "C:/Users/pgaju/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-abspage.sty" 1773584792 2269 91cd03da61ab1da00145ba8a81560051 ""
   "C:/Users/pgaju/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-base.sty" 1773584792 20785 8db5f0a2b2ce96dda9fac87ccab29449 ""
   "C:/Users/pgaju/texmf/tex/latex/local/evan.sty" 1771734440 29770 b9305cfa1e10857183abaea4b60464cc ""
-  "c:/Users/pgaju/OneDrive/Documents/Coding/JMOC-2026-Assignments/assignments/lengths.tex" 1798285793 1262 dd87af24c751177a06e180d0e57b5eaa ""
-  "lengths.aux" 1798285797 584 a699d0b55d68d401e05a9323a44dbda4 "pdflatex"
-  "lengths.pre" 1798285796 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "lengths.tex" 1798285793 1262 dd87af24c751177a06e180d0e57b5eaa ""
+  "c:/Users/pgaju/OneDrive/Documents/Coding/JMOC-2026-Assignments/assignments/lengths.tex" 1798285918 1841 2c912ad21d94c8366eb2782e5a642fa8 ""
+  "lengths.aux" 1798285925 928 ccac60cc226e65cdcf93e31d9813f9ef "pdflatex"
+  "lengths.pre" 1798285923 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "lengths.tex" 1798285918 1841 2c912ad21d94c8366eb2782e5a642fa8 ""
   (generated)
   "lengths.aux"
   "lengths.log"

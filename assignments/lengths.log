@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.4)  26 DEC 2026 17:34
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.4)  26 DEC 2026 17:37
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1288,24 +1288,32 @@ File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 
 {C:/Users/pgaju/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
 Package hyperref Info: bookmark level for unknown problem* defaults to 0 on input line 25.
+Package mdframed Info: mdframed detected package amsthm 
+ changed the theorem header of amsthm
+(mdframed)              on input line 43.
+Package hyperref Info: bookmark level for unknown remark defaults to 0 on input line 43.
  [2] (lengths.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2020/03/25>
  ***********
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
  ) 
 Here is how much of TeX's memory you used:
- 39710 strings out of 467441
- 850146 string characters out of 5407591
- 1433561 words of memory out of 5000000
- 68331 multiletter control sequences out of 15000+600000
- 640210 words of font info for 105 fonts, out of 8000000 for 9000
+ 39891 strings out of 467441
+ 854617 string characters out of 5407591
+ 1435561 words of memory out of 5000000
+ 68490 multiletter control sequences out of 15000+600000
+ 643178 words of font info for 124 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 130i,20n,131p,11308b,536s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 130i,20n,131p,11308b,1063s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/pgaju/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/pgaju/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Users/pgaju/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/pgaju/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/pgaju/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/pgaju/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/pgaju/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/pgaju/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssbx10.pfb><C:/Users/pgaju/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on lengths.pdf (2 pages, 119791 bytes).
+Output written on lengths.pdf (2 pages, 124528 bytes).
 PDF statistics:
- 89 PDF objects out of 1000 (max. 8388607)
- 5 named destinations out of 1000 (max. 500000)
- 24685 words of extra memory for PDF output out of 24883 (max. 10000000)
+ 94 PDF objects out of 1000 (max. 8388607)
+ 8 named destinations out of 1000 (max. 500000)
+ 30829 words of extra memory for PDF output out of 35830 (max. 10000000)
 
